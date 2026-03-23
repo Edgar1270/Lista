@@ -18,7 +18,7 @@ Um projeto simples de **Lista de Tarefas (To-Do List)**, onde o usuário pode ad
 
 * HTML5
 * CSS3
-* JavaScript (Vanilla JS)
+* JavaScript 
 
 ---
 
